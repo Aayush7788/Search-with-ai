@@ -1,0 +1,4 @@
+/* Cleared to remove default Vite styles like layout boxes and vertical lines. Styles moved to App.css or reset globally. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
